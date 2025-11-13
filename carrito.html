@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>LasDelicias</title>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg ">
+  <div class="container-fluid">
+    <h1 class="ms-md-5 "> LAS DELICIAS</h1>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto me-md-5 ">
+        <li class="nav-item me-md-4">
+          <a class="nav-link " aria-current="page" href="index.html">Inicio</a>
+        </li>
+        <li class="nav-item me-md-4">
+          <a class="nav-link" href="catalogo.html">Catalogo</a>
+        </li>
+        <li class="nav-item me-md-4">
+          <a class="nav-link" href="carrito.html">Carrito</a>
+        </li>
+        <li class="nav-item me-md-4">
+          <a class="nav-link " href="login.html">Iniciar Sesion</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<section class="container my-5">
+  <div class="row">
+    <div class="col-12">
+      <div class="card border-0 shadow-sm">
+        <div class="card-body p-4 bg-white">
+          <h2 class="mb-4">Carrito de compras</h2>
+
+          <div class="table-responsive">
+            <table class="table align-middle" id="cartTable">
+              <thead class="table-light">
+                <tr>
+                  <th scope="col">#</th>
+                  <th scope="col">Artículo</th>
+                  <th scope="col" class="text-center">Cantidad</th>
+                  <th scope="col" class="text-end">Precio unitario</th>
+                  <th scope="col" class="text-end">Importe</th>
+                  <th scope="col" class="text-center">Acción</th>
+                </tr>
+              </thead>
+              <tbody>
+           
+                <tr data-id="1" data-price="45.00">
+                  <th scope="row" class="row-num">1</th>
+                  <td>
+                    <div class="d-flex align-items-center gap-3">
+                      <img src="torta-chocolate.jpg" alt="Torta chocolate" class="img-fluid" style="width:72px; height:72px; object-fit:cover; border-radius:8px;">
+                      <div>
+                        <div class="fw-semibold">Torta Chocolate</div>
+                        <small class="text-muted">Tamaño: mediano</small>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="text-center">
+                    <input class="form-control form-control-sm qty-input mx-auto" type="number" min="1" value="1" style="width:80px;" />
+                  </td>
+                  <td class="text-end price-cell">S/ 45.00</td>
+                  <td class="text-end subtotal-cell">S/ 45.00</td>
+                  <td class="text-center">
+                    <button class="btn btn-sm btn-outline-danger remove-item" type="button" aria-label="Eliminar">Eliminar</button>
+                  </td>
+                </tr>
+
+                <tr data-id="2" data-price="12.50">
+                  <th scope="row" class="row-num">2</th>
+                  <td>
+                    <div class="d-flex align-items-center gap-3">
+                      <img src="keke-vainilla.jpg" alt="Keke vainilla" class="img-fluid" style="width:72px; height:72px; object-fit:cover; border-radius:8px;">
+                      <div>
+                        <div class="fw-semibold">Keke Vainilla</div>
+                        <small class="text-muted">Caja x6</small>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="text-center">
+                    <input class="form-control form-control-sm qty-input mx-auto" type="number" min="1" value="2" style="width:80px;" />
+                  </td>
+                  <td class="text-end price-cell">S/ 12.50</td>
+                  <td class="text-end subtotal-cell">S/ 25.00</td>
+                  <td class="text-center">
+                    <button class="btn btn-sm btn-outline-danger remove-item" type="button" aria-label="Eliminar">Eliminar</button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="row mt-4">
+            <div class="col-12 col-md-6">
+              <div class="mb-3">
+                <label for="coupon" class="form-label">Código de descuento (opcional)</label>
+                <div class="input-group">
+                  <input id="coupon" class="form-control" placeholder="Ingresa tu cupón">
+                  <button class="btn btn-outline-secondary" id="applyCoupon" type="button">Aplicar</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12 col-md-6">
+              <div class="card border-0 bg-light p-3">
+                <div class="d-flex justify-content-between mb-2">
+                  <div>Subtotal</div>
+                  <div id="subtotalText">S/ 70.00</div>
+                </div>
+                <div class="d-flex justify-content-between mb-2">
+                  <div>Envío</div>
+                  <div id="shippingText">S/ 0.00</div>
+                </div>
+                <hr>
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <div class="fw-semibold fs-5">Total</div>
+                  <div class="fw-bold fs-5" id="totalText">S/ 70.00</div>
+                </div>
+                <div class="d-grid">
+                  <button id="checkoutBtn" class="btn btn-danger btn-lg" type="button">IR A PAGAR</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div> 
+      </div> 
+    </div>
+  </div>
+</section>
+<script src="script.js"></script>   
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script> 
+</body>
+</html>

@@ -1,0 +1,244 @@
+.navbar h1{
+    color: rgb(214, 15, 15);
+    font-weight: bold;
+    font-size: 50px;
+}
+.navbar a{
+    font-weight: bold;
+    font-size: 25px;
+}
+.navbar ul{
+    text-align: center;
+}
+
+.video-banner {
+  position: relative;
+  width: 100%;
+  min-height: 95vh;    
+  height: 95vh;        
+  overflow: hidden;
+}
+
+
+.banner-video{
+  position: absolute;
+  inset: 0;            
+  width: 100%;
+  height: 100%;
+  object-fit:cover;  
+  z-index: 0;
+}
+
+.banner-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.45); 
+  z-index: 1;
+}
+
+.banner-content {
+  z-index: 2;
+}
+
+
+.banner-title {
+  color: #ff1e1e; 
+  font-weight: 800;
+  text-shadow: 0 6px 20px rgba(0,0,0,0.45);
+  font-size: clamp(2rem, 6vw, 4.5rem);
+}
+
+
+.banner-content .btn {
+  box-shadow: 0 6px 18px rgba(0,0,0,0.28);
+}
+.card-nosotros{
+    background-color: rgba(242, 245, 245, 0.617);
+   box-shadow: 0px 0px 40px 20px rgba(0,0,0,0.15);
+}
+
+.formulario-bg {
+  background-image: url("pasteleria_formulario.jpg"); 
+  background-size: cover;          
+  background-position: center;     
+  background-repeat: no-repeat;
+  width: 100%;
+  height: 100vh;                  
+  display: flex;                   
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  box-shadow: 10px 10px 5px 10px rgba(0, 0, 0, 1);
+}
+
+.formulario-bg::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.25);
+  z-index: 0;
+}
+
+.form-delicias {
+  position: relative;
+  z-index: 1;                     
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(6px);      
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  max-width: 700px;                
+  width: 90%;                      
+}
+
+.table img { border-radius: 8px; }
+.table thead th { font-weight: 600; }
+.table .remove-item { min-width: 88px; }
+
+@media (max-width: 576px) {
+  .table thead { display: none; }
+  .table tbody td { display: block; width: 100%; }
+  .table tbody tr { margin-bottom: 1rem; display: block; border: 1px solid #eee; padding: .75rem; border-radius: .5rem; }
+  .table tbody td.text-end, .table tbody td.text-center { text-align: left !important; }
+  .table tbody .qty-input { width: 100% !important; margin-top: .5rem; }
+}
+.card-product {
+  border-radius: 12px;
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+.card-product:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+.card-product .product-img {
+  height: 220px;
+  object-fit: cover;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+}
+.card-product .card-body { min-height: 120px; }
+.price-btn {
+  min-width: 110px;
+}
+
+:root{
+  --brand-red: #dc3545;
+  --muted: #6c757d;
+}
+
+.video-banner {
+  position: relative;
+  width: 100%;
+  height: 70vh;
+  overflow: hidden;
+}
+
+.banner-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
+.banner-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+  z-index: 1;
+}
+
+.banner-content {
+  position: relative;
+  z-index: 2;
+  color: white;
+}
+
+.banner-title {
+  color: var(--brand-red);
+  font-weight: 800;
+  font-size: clamp(2rem, 6vw, 4.5rem);
+  text-shadow: 0 6px 20px rgba(0,0,0,0.45);
+}
+
+.card-nosotros img {
+  max-height: 340px;
+  object-fit: cover;
+}
+
+.mission-card, .vision-card {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.mission-card .card-body, .vision-card .card-body {
+  padding: 1.7rem;
+}
+
+.local-list .list-group-item {
+  background: transparent;
+  border-left: 4px solid rgba(220,53,69,0.08);
+  padding-left: 0.75rem;
+}
+
+.map-placeholder img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+footer {
+  border-top: 1px solid rgba(255,255,255,0.03);
+}
+
+footer a { color: #f8f9fa; }
+footer a:hover { color: var(--brand-red); text-decoration: none; }
+
+
+@media (max-width: 576px) {
+  .banner-title { font-size: 2.2rem; }
+  .video-banner { height: 55vh; }
+  .mission-card .card-body, .vision-card .card-body { padding: 1rem; }
+}
+
+h2, h3 { color: #111; }
+.lead { color: #333; }
+.carousel .card-carousel {
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  background: transparent;
+}
+
+.card-carousel img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.12);
+}
+
+.card-carousel .card-body {
+  padding: 0.6rem 0;
+  text-align: center;
+  background: rgba(255,255,255,0.95); 
+  margin-top: 8px;
+  border-radius: 8px;
+}
+
+.card-carousel .card-title {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #111;
+}
+
+
+.carousel .row .col-12 { padding-left: .35rem; padding-right: .35rem; }
+
+
+@media (min-width: 992px) {
+  .card-carousel img { height: 200px; }
+}
